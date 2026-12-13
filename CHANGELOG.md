@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-12-13
+
+### Changed
+- Dev stack updated and verified against Filament **v5.12**, Livewire **v4.4**, Laravel **13**, and OpenSpout **v4.33**
+- Test table mocks updated for Filament’s `hasPivotRecordKeys()` API
+
 ## [1.2.0] - 2026-08-26
 
 ### Added

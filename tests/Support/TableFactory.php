@@ -19,6 +19,7 @@ class TableFactory
 
         $table->shouldReceive('getColumns')->andReturn($columns);
         $table->shouldReceive('getVisibleColumns')->andReturn($columns);
+        $table->shouldReceive('hasPivotRecordKeys')->andReturn(false);
 
         return $table;
     }

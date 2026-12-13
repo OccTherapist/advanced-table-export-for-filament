@@ -325,7 +325,8 @@ Edit `resources/views/vendor/advanced-table-export-for-filament/pdf/table.blade.
 |---------|-------|
 | **v1.0.0** | JSON, XML, clipboard, quick export ActionGroups, `formats()` API |
 | **v1.1.0** | Word (.docx) export via PhpWord |
-| **v1.2.0** *(current)* | End-user additional-columns UI |
+| **v1.2.0** | End-user additional-columns UI |
+| **v1.2.1** *(current)* | Verified against Filament v5.12 / Laravel 13 |
 
 ---
 
